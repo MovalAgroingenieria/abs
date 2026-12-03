@@ -13,6 +13,6 @@
         "queue_job_batch",
     ],
     "external_dependencies": {
-        "python": ["Crypto.Cipher", "Pillow>=10.0.0"],
+        "python": ["pycryptodome", "Pillow>=10.0.0"],
     },
 }
