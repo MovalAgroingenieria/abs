@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-11 12:06+0000\n"
-"PO-Revision-Date: 2026-08-11 12:06+0000\n"
+"POT-Creation-Date: 2026-12-16 14:37+0000\n"
+"PO-Revision-Date: 2026-12-16 14:37+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -16,9 +16,29 @@ msgstr ""
 "Plural-Forms: \n"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__meeting_count
+msgid "# Meetings"
+msgstr "# Reuniones"
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__supplier_invoice_count
 msgid "# Vendor Bills"
 msgstr "# Facturas de proveedor"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__credit_control_communication_count
+msgid "# of Credit Control Communications"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__credit_control_count
+msgid "# of Credit Control Lines"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__owned_location_count
+msgid "# of Owned Locations"
+msgstr ""
 
 #. module: base_invoicing
 #: model_terms:ir.ui.view,arch_db:base_invoicing.account_invoiceset_view_kanban
@@ -305,6 +325,11 @@ msgid "Address Type"
 msgstr "Tipo de dirección"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_account_invoiceset__all_invoices_posted
+msgid "All invoices posted"
+msgstr ""
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_account_invoiceset__all_productlinks_configured
 msgid "All product-links are configured"
 msgstr "¿Todos los enlaces lote-producto están configurados (s/n)?"
@@ -336,6 +361,13 @@ msgid "Apply"
 msgstr "Aplicar"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__area_unit_name
+msgid "Area unit name"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_fsm_location__fee_ids
+#: model:ir.model.fields,field_description:base_invoicing.field_fsm_person__fee_ids
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__fee_ids
 #: model:ir.model.fields,field_description:base_invoicing.field_res_partner__fee_ids
 #: model:ir.model.fields,field_description:base_invoicing.field_res_users__fee_ids
@@ -363,6 +395,16 @@ msgstr "Contabilizar facturas automáticamente"
 msgid "Automatically post bills for this trusted partner"
 msgstr ""
 "Contabilizar automáticamente las facturas de este partner de confianza"
+
+#. module: base_invoicing
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__receipt_reminder_email
+msgid ""
+"Automatically send a confirmation email to the vendor X days before the "
+"expected receipt date, asking him to confirm the exact date."
+msgstr ""
+"Enviar automáticamente un correo de confirmación al proveedor X días antes "
+"de la fecha de recepción prevista, solicitándole que confirme la fecha "
+"exacta."
 
 #. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_account_selectable_item__aux_01
@@ -483,6 +525,11 @@ msgstr "Definición de campo auxiliar para elementos seleccionables"
 #: model:ir.model.fields,field_description:base_invoicing.field_product_category__aux_field_ids
 msgid "Auxiliary fields"
 msgstr "Campos auxiliares"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__available_peppol_eas
+msgid "Available Peppol Eas"
+msgstr "EAS Peppol disponibles"
 
 #. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__avatar_1920
@@ -621,9 +668,29 @@ msgid "Blacklist"
 msgstr "Lista negra"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__mobile_blacklisted
+msgid "Blacklisted Phone Is Mobile"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__phone_blacklisted
+msgid "Blacklisted Phone is Phone"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__es_libro
+msgid "Book"
+msgstr ""
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__message_bounce
 msgid "Bounce"
 msgstr "Rebote"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__buyer_id
+msgid "Buyer"
+msgstr "Comprador"
 
 #. module: base_invoicing
 #: model_terms:ir.ui.view,arch_db:base_invoicing.account_invoiceset_view_form
@@ -783,9 +850,23 @@ msgid "Check this box if this contact is an Employee."
 msgstr "Marque si este contacto es un empleado."
 
 #. module: base_invoicing
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__country_enforce_cities
+msgid ""
+"Check this box to ensure every address created in that country has a 'City' "
+"chosen in the list of the country's cities."
+msgstr ""
+"Marque esta casilla para asegurarse de que toda dirección creada en ese país"
+" tenga una 'Ciudad' seleccionada de la lista de ciudades del país."
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__city
 msgid "City"
 msgstr "Ciudad"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__city_id
+msgid "City ID"
+msgstr "ID de ciudad"
 
 #. module: base_invoicing
 #: model_terms:ir.ui.view,arch_db:base_invoicing.account_invoiceset_view_list
@@ -807,6 +888,15 @@ msgstr "Código (valor numérico)"
 #: model:ir.model.fields,field_description:base_invoicing.field_account_invoiceset__alphanum_code
 msgid "Code of invoice set"
 msgstr "Código de lote"
+
+#. module: base_invoicing
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__peppol_eas
+msgid ""
+"Code used to identify the Endpoint for BIS Billing 3.0 and its derivatives.\n"
+"             List available at https://docs.peppol.eu/poacc/billing/3.0/codelist/eas/"
+msgstr ""
+"Código utilizado para identificar el Endpoint para BIS Billing 3.0 y sus derivados.\n"
+"             Lista disponible en https://docs.peppol.eu/poacc/billing/3.0/codelist/eas/"
 
 #. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__color
@@ -840,6 +930,11 @@ msgstr "Comentarios"
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__commercial_partner_id
 msgid "Commercial Entity"
 msgstr "Entidad comercial"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__es_registro_mercantil
+msgid "Commercial Registry"
+msgstr ""
 
 #. module: base_invoicing
 #: model:ir.model.fields.selection,name:base_invoicing.selection__account_invoiceset__state__committed
@@ -914,11 +1009,6 @@ msgid "Complete Name"
 msgstr "Nombre completo"
 
 #. module: base_invoicing
-#: model:ir.model,name:base_invoicing.model_res_config_settings
-msgid "Config Settings"
-msgstr "Ajustes de configuración"
-
-#. module: base_invoicing
 #: model:ir.model,name:base_invoicing.model_wizard_config_billable_item_fields
 msgid "Configure billable item fields"
 msgstr "Configurar campos de elementos facturables"
@@ -955,6 +1045,11 @@ msgstr "Confirmar acción de enlace lote-producto"
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__child_ids
 msgid "Contact"
 msgstr "Contacto"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__contract_ids
+msgid "Contracts"
+msgstr "Contratos"
 
 #. module: base_invoicing
 #: model:ir.model.fields,help:base_invoicing.field_res_fee__message_bounce
@@ -1005,6 +1100,16 @@ msgid "Created on"
 msgstr "Creado el"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__credit_control_analysis_ids
+msgid "Credit Control Levels"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__credit_policy_id
+msgid "Credit Control Policy"
+msgstr ""
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__credit_limit
 msgid "Credit Limit"
 msgstr "Límite de crédito"
@@ -1025,6 +1130,8 @@ msgid "Currency"
 msgstr "Moneda"
 
 #. module: base_invoicing
+#. odoo-python
+#: code:addons/base_invoicing/models/account_selectable_item_hybrid_view.py:0
 #: model:ir.model.fields,field_description:base_invoicing.field_account_selectable_item__partner_id
 #: model:ir.model.fields.selection,name:base_invoicing.selection__account_invoiceset__invoice_type__customer
 #: model_terms:ir.ui.view,arch_db:base_invoicing.account_move_line_view_list
@@ -1033,6 +1140,21 @@ msgstr "Moneda"
 #: model_terms:ir.ui.view,arch_db:base_invoicing.account_selectable_item_view_tree
 msgid "Customer"
 msgstr "Cliente"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__property_stock_customer
+msgid "Customer Location"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__customer_payment_mode_id
+msgid "Customer Payment Mode"
+msgstr "Modo de pago del cliente"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__payment_note
+msgid "Customer Payment Promise"
+msgstr ""
 
 #. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__property_payment_term_id
@@ -1065,6 +1187,11 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:base_invoicing.account_move_line_view_search
 msgid "Date"
 msgstr "Fecha"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__reminder_date_before_receipt
+msgid "Days Before Receipt"
+msgstr "Días antes de la recepción"
 
 #. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__days_sales_outstanding
@@ -1191,6 +1318,11 @@ msgstr ""
 "editor de dominio estándar."
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__street_number2
+msgid "Door"
+msgstr "Puerta"
+
+#. module: base_invoicing
 #: model:ir.model.fields.selection,name:base_invoicing.selection__account_invoiceset__state__draft
 #: model_terms:ir.ui.view,arch_db:base_invoicing.account_invoiceset_view_search
 #: model_terms:ir.ui.view,arch_db:base_invoicing.account_move_line_view_search
@@ -1245,6 +1377,21 @@ msgid "Employee"
 msgstr "Empleado"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__employee_ids
+msgid "Employees"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__employees_count
+msgid "Employees Count"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__country_enforce_cities
+msgid "Enforce Cities"
+msgstr "Forzar ciudades"
+
+#. module: base_invoicing
 #: model:ir.model.fields.selection,name:base_invoicing.selection__account_invoiceset__state__error
 #: model_terms:ir.ui.view,arch_db:base_invoicing.account_invoiceset_view_search
 msgid "Error"
@@ -1266,6 +1413,13 @@ msgstr "Detalles del error"
 #: code:addons/base_invoicing/models/account_selectable_item.py:0
 msgid "Error in template: %(error)s"
 msgstr "Error en la plantilla: %(error)s"
+
+#. module: base_invoicing
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__vies_valid
+msgid "European VAT numbers are automatically checked on the VIES database."
+msgstr ""
+"Los números de IVA europeos se comprueban automáticamente en la base de "
+"datos VIES."
 
 #. module: base_invoicing
 #. odoo-python
@@ -1342,6 +1496,23 @@ msgid "Field mapping"
 msgstr "Mapeo de campos"
 
 #. module: base_invoicing
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__phone_sanitized
+msgid ""
+"Field used to store sanitized phone number. Helps speeding up searches and "
+"comparisons."
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__firstname
+msgid "First name"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__firstname_required
+msgid "Firstname Required"
+msgstr ""
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__fiscal_country_codes
 msgid "Fiscal Country Codes"
 msgstr "Códigos fiscales de país"
@@ -1382,6 +1553,11 @@ msgstr ""
 "char/text: la cadena."
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__payment_responsible_id
+msgid "Follow-up Responsible"
+msgstr ""
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_account_invoiceset__message_follower_ids
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__message_follower_ids
 msgid "Followers"
@@ -1397,6 +1573,11 @@ msgstr "Seguidores (Partners)"
 #: model:ir.model.fields,help:base_invoicing.field_res_fee__activity_type_icon
 msgid "Font awesome icon e.g. fa-tasks"
 msgstr "Icono Font Awesome, ej. fa-tasks"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__form_has_lastname_first
+msgid "Form Has Lastname First"
+msgstr ""
 
 #. module: base_invoicing
 #: model:ir.model.fields,help:base_invoicing.field_res_fee__email_formatted
@@ -1431,6 +1612,11 @@ msgid "From invoice set: yes"
 msgstr "Generada por un lote: sí"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__global_location_number
+msgid "GLN"
+msgstr ""
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__partner_latitude
 msgid "Geo Latitude"
 msgstr "Latitud"
@@ -1441,9 +1627,19 @@ msgid "Geo Longitude"
 msgstr "Longitud"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__date_localization
+msgid "Geolocation Date"
+msgstr "Fecha de geolocalización"
+
+#. module: base_invoicing
 #: model_terms:ir.ui.view,arch_db:base_invoicing.account_move_line_view_pivot
 msgid "Global Invoicing"
 msgstr "Facturación global"
+
+#. module: base_invoicing
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__global_location_number
+msgid "Global Location Number"
+msgstr "Número de localización global"
 
 #. module: base_invoicing
 #: model_terms:ir.ui.view,arch_db:base_invoicing.product_category_form_view_invoicing
@@ -1462,6 +1658,16 @@ msgstr "Valor de agrupamiento"
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__has_message
 msgid "Has Message"
 msgstr "Tiene un mensaje"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__street_number
+msgid "House"
+msgstr "Casa"
+
+#. module: base_invoicing
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__lended_loan_count
+msgid "How many Loans this partner lended to us ?"
+msgstr ""
 
 #. module: base_invoicing
 #: model:ir.model,name:base_invoicing.model_account_selectable_item_hybrid_view
@@ -1523,7 +1729,9 @@ msgstr "Si está marcado, hay mensajes nuevos que requieren su atención."
 
 #. module: base_invoicing
 #: model:ir.model.fields,help:base_invoicing.field_account_invoiceset__message_has_error
+#: model:ir.model.fields,help:base_invoicing.field_account_invoiceset__message_has_sms_error
 #: model:ir.model.fields,help:base_invoicing.field_res_fee__message_has_error
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__message_has_sms_error
 msgid "If checked, some messages have a delivery error."
 msgstr "Si se encuentra seleccionado, algunos mensajes tienen error de envío."
 
@@ -1541,6 +1749,13 @@ msgid ""
 "If the email address is on the blacklist, the contact won't receive mass "
 "mailing anymore, from any list"
 msgstr "Si el correo está en lista negra, no recibirá más mailing masivo."
+
+#. module: base_invoicing
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__phone_sanitized_blacklisted
+msgid ""
+"If the sanitized phone number is on the blacklist, the contact won't receive"
+" mass mailing sms anymore, from any list"
+msgstr ""
 
 #. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__ignore_abnormal_invoice_amount
@@ -1598,6 +1813,22 @@ msgid "Incorrect value for \"Category Code\"."
 msgstr "Valor incorrecto de \"Código de categoría\"."
 
 #. module: base_invoicing
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__mobile_blacklisted
+msgid ""
+"Indicates if a blacklisted sanitized phone number is a mobile number. Helps "
+"distinguish which number is blacklisted             when there is both a "
+"mobile and phone field in a model."
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__phone_blacklisted
+msgid ""
+"Indicates if a blacklisted sanitized phone number is a phone number. Helps "
+"distinguish which number is blacklisted             when there is both a "
+"mobile and phone field in a model."
+msgstr ""
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__industry_id
 msgid "Industry"
 msgstr "Sector"
@@ -1620,6 +1851,11 @@ msgid ""
 msgstr ""
 "Referencia interna al proceso en segundo plano que actualmente calcula (o "
 "que calculó por última vez) este lote."
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__vies_valid
+msgid "Intra-Community Valid"
+msgstr "Válido intracomunitario"
 
 #. module: base_invoicing
 #. odoo-python
@@ -1864,14 +2100,34 @@ msgid "Is Follower"
 msgstr "Es un seguidor"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__is_peppol_edi_format
+msgid "Is Peppol Edi Format"
+msgstr "Es formato EDI Peppol"
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__is_public
 msgid "Is Public"
 msgstr "Es público"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__is_ubl_format
+msgid "Is Ubl Format"
+msgstr "Es formato UBL"
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__is_company
 msgid "Is a Company"
 msgstr "Es empresa"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__fsm_location
+msgid "Is a FS Location"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__fsm_person
+msgid "Is a FS Worker"
+msgstr ""
 
 #. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_account_invoiceset__calculated
@@ -1999,6 +2255,16 @@ msgid "Language"
 msgstr "Idioma"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__last_password_reset
+msgid "Last Password Reset"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__last_password_reset_attempt
+msgid "Last Password Reset Attempt"
+msgstr ""
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_account_invoiceset__write_uid
 #: model:ir.model.fields,field_description:base_invoicing.field_account_invoiceset_productlink__write_uid
 #: model:ir.model.fields,field_description:base_invoicing.field_account_selectable_item__write_uid
@@ -2037,9 +2303,34 @@ msgid "Last calculation error"
 msgstr "Último error de cálculo"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__lastname
+msgid "Last name"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__calendar_last_notif_ack
+msgid "Last notification marked as read from base Calendar"
+msgstr "Última notificación marcada como leída del calendario base"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__lastname_required
+msgid "Lastname Required"
+msgstr ""
+
+#. module: base_invoicing
 #: model_terms:ir.ui.view,arch_db:base_invoicing.product_category_aux_field_line_view_tree
 msgid "Leave empty to use field name"
 msgstr "Dejar vacío para usar el nombre del campo"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__lended_loan_ids
+msgid "Lended Loan"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__lended_loan_count
+msgid "Lended Loan Count"
+msgstr ""
 
 #. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_account_invoiceset_productlink__display_type
@@ -2075,6 +2366,11 @@ msgid "Main actions"
 msgstr "Acciones principales"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__manual_followup
+msgid "Manual Followup"
+msgstr ""
+
+#. module: base_invoicing
 #. odoo-python
 #: code:addons/base_invoicing/models/product_category_invoice_line_field_map.py:0
 msgid ""
@@ -2097,6 +2393,11 @@ msgid "Massive Invoicing"
 msgstr "Facturación por lotes"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__meeting_ids
+msgid "Meetings"
+msgstr "Reuniones"
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_account_invoiceset__message_has_error
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__message_has_error
 msgid "Message Delivery error"
@@ -2106,6 +2407,16 @@ msgstr "Error de Envío de Mensaje"
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__invoice_warn_msg
 msgid "Message for Invoice"
 msgstr "Mensaje para factura"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__purchase_warn_msg
+msgid "Message for Purchase Order"
+msgstr "Mensaje para orden de compra"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__picking_warn_msg
+msgid "Message for Stock Picking"
+msgstr ""
 
 #. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_account_invoiceset__message_ids
@@ -2168,6 +2479,26 @@ msgid "Name"
 msgstr "Nombre"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__payment_next_action
+msgid "Next Action"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__payment_next_action_date
+msgid "Next Action Date"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__payment_next_action_type
+msgid "Next Action Type"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "Próximo evento de calendario de actividad"
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__activity_date_deadline
 msgid "Next Activity Deadline"
 msgstr "Fecha límite de próxima actividad"
@@ -2223,6 +2554,13 @@ msgid "Number of Actions"
 msgstr "Número de acciones"
 
 #. module: base_invoicing
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__reminder_date_before_receipt
+msgid "Number of days to send reminder email before the promised receipt date"
+msgstr ""
+"Número de días para enviar el correo de recordatorio antes de la fecha de "
+"recepción prometida"
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_account_invoiceset__message_has_error_counter
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__message_has_error_counter
 msgid "Number of errors"
@@ -2249,6 +2587,21 @@ msgstr "Número de mensajes que requieren una acción"
 #: model:ir.model.fields,help:base_invoicing.field_res_fee__message_has_error_counter
 msgid "Number of messages with delivery error"
 msgstr "Número de mensajes con error de envío"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__number_of_parcels
+msgid "Number of parcels"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__number_of_partnerlinks
+msgid "Number of partner-links"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__number_of_properties
+msgid "Number of properties"
+msgstr ""
 
 #. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_account_invoiceset_productlink__number_of_selectable_items
@@ -2296,6 +2649,48 @@ msgstr ""
 "los del producto."
 
 #. module: base_invoicing
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__payment_responsible_id
+msgid ""
+"Optionally you can assign a user to this field, which will make him "
+"responsible for the action."
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__owned_location_ids
+msgid "Owned Locations"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__es_folio
+msgid "Page"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__area_official_parcels
+msgid "Parcel Area"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__area_official_parcels_m2
+msgid "Parcel Area (m²)"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__is_holder
+msgid "Parcel Holder"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__partnerlink_ids
+msgid "Parcel Partner-Links"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__parcel_ids
+msgid "Parcels"
+msgstr ""
+
+#. module: base_invoicing
 #: model_terms:ir.ui.view,arch_db:base_invoicing.product_category_search_view_invoicing
 msgid "Parent"
 msgstr "Padre"
@@ -2312,14 +2707,19 @@ msgid "Partner"
 msgstr "Empresa/Contacto"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__partner_code
+msgid "Partner Code"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__partner_code_asstr
+msgid "Partner Code (as string)"
+msgstr ""
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__partner_company_registry_placeholder
 msgid "Partner Company Registry Placeholder"
 msgstr "Marcador registro mercantil"
-
-#. module: base_invoicing
-#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__contract_ids
-msgid "Partner Contracts"
-msgstr "Contratos"
 
 #. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__use_partner_credit_limit
@@ -2347,9 +2747,19 @@ msgid "Partner-specific comment templates that can be included in reports."
 msgstr "Plantillas de comentarios por partner para informes."
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__password_reset_attempt_count
+msgid "Password Reset Attempt Count"
+msgstr ""
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__debit_limit
 msgid "Payable Limit"
 msgstr "Límite a pagar"
+
+#. module: base_invoicing
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__payment_note
+msgid "Payment Note"
+msgstr ""
 
 #. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_account_invoiceset__payment_term_id
@@ -2375,9 +2785,24 @@ msgid "Pending"
 msgstr "Pendiente"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__peppol_endpoint
+msgid "Peppol Endpoint"
+msgstr "Endpoint Peppol"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__peppol_eas
+msgid "Peppol e-address (EAS)"
+msgstr "Dirección electrónica Peppol (EAS)"
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_account_invoiceset__invoice_generation_progress
 msgid "Percentage of progress during invoice generation"
 msgstr "Porcentaje de avance durante el proceso de generación de facturas"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__perform_vies_validation
+msgid "Perform Vies Validation"
+msgstr "Realizar validación VIES"
 
 #. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__phone
@@ -2385,9 +2810,24 @@ msgid "Phone"
 msgstr "Teléfono"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__phone_sanitized_blacklisted
+msgid "Phone Blacklisted"
+msgstr ""
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__partner_phone
 msgid "Phone of partner"
 msgstr "Teléfono"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__phones
+msgid "Phone(s)"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__phone_mobile_search
+msgid "Phone/Mobile"
+msgstr ""
 
 #. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_account_invoiceset_productlink__populated
@@ -2434,6 +2874,11 @@ msgstr "Precio"
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__property_product_pricelist
 msgid "Pricelist"
 msgstr "Lista de precios"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__service_location_id
+msgid "Primary Service Location"
+msgstr ""
 
 #. module: base_invoicing
 #: model_terms:ir.ui.view,arch_db:base_invoicing.wizard_confirm_productlink_action_view_form
@@ -2503,6 +2948,12 @@ msgid "Product is required for product lines."
 msgstr "El producto es obligatorio en líneas de producto."
 
 #. module: base_invoicing
+#. odoo-python
+#: code:addons/base_invoicing/models/account_selectable_item_hybrid_view.py:0
+msgid "Product link"
+msgstr "Producto del lote"
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_account_selectable_item__productlink_id
 msgid "Product of invoice set"
 msgstr "Producto de lote de facturas"
@@ -2531,6 +2982,21 @@ msgid "Products in categories that support massive invoicing."
 msgstr "Productos en categorías que soportan facturación masiva."
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__property_ids
+msgid "Properties"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__area_official_properties
+msgid "Property Area"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__area_official_properties_m2
+msgid "Property Area (m²)"
+msgstr ""
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__property_inbound_payment_method_line_id
 msgid "Property Inbound Payment Method Line"
 msgstr "Método de pago entrante"
@@ -2544,6 +3010,21 @@ msgstr "Método de pago saliente"
 #: model:ir.model.fields.selection,name:base_invoicing.selection__account_invoiceset__journal_type__purchase
 msgid "Purchase"
 msgstr "Compra"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__purchase_contract_count
+msgid "Purchase Contracts"
+msgstr "Contratos de compra"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__purchase_order_count
+msgid "Purchase Order Count"
+msgstr "Nº de pedidos de compra"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__purchase_warn
+msgid "Purchase Order Warning"
+msgstr "Aviso de pedido de compra"
 
 #. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_account_billable_item__invoiced_purchase
@@ -2577,6 +3058,8 @@ msgid "Q4/%s"
 msgstr "T4/%s"
 
 #. module: base_invoicing
+#. odoo-python
+#: code:addons/base_invoicing/models/account_selectable_item_hybrid_view.py:0
 #: model:ir.model.fields,field_description:base_invoicing.field_account_selectable_item__quantity
 #: model:ir.model.fields,field_description:base_invoicing.field_base_invoicing_billable_item_test__quantity
 #: model_terms:ir.ui.view,arch_db:base_invoicing.account_move_line_view_list
@@ -2604,6 +3087,17 @@ msgid "Queue Job"
 msgstr "Cola de trabajos"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_account_invoiceset__rating_ids
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__rating_ids
+msgid "Ratings"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__receipt_reminder_email
+msgid "Receipt Reminder"
+msgstr "Recordatorio de recepción"
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__ref
 msgid "Reference"
 msgstr "Referencia"
@@ -2624,9 +3118,19 @@ msgid "Related Company"
 msgstr "Empresa relacionada"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__fsm_location_ids
+msgid "Related FS Location"
+msgstr ""
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__partner_parent_id
 msgid "Related company of partner"
 msgstr "Compañía"
+
+#. module: base_invoicing
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__employee_ids
+msgid "Related employees based on their private address"
+msgstr ""
 
 #. module: base_invoicing
 #. odoo-python
@@ -2646,9 +3150,20 @@ msgid "Return"
 msgstr "Volver"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_account_invoiceset__message_has_sms_error
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: base_invoicing
 #: model:ir.model.fields.selection,name:base_invoicing.selection__account_invoiceset__journal_type__sale
 msgid "Sale"
 msgstr "Venta"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__sale_contract_count
+msgid "Sale Contracts"
+msgstr "Contratos de venta"
 
 #. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_account_billable_item__invoiced_sale
@@ -2670,6 +3185,11 @@ msgstr "Comercial"
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__user_id
 msgid "Salesperson"
 msgstr "Comercial"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__phone_sanitized
+msgid "Sanitized Number"
+msgstr ""
 
 #. module: base_invoicing
 #. odoo-javascript
@@ -2698,6 +3218,12 @@ msgid "Search view"
 msgstr "Vista de búsqueda"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__lastname2
+msgid "Second last name"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__es_seccion
 #: model:ir.model.fields.selection,name:base_invoicing.selection__account_invoiceset_productlink__display_type__line_section
 msgid "Section"
 msgstr "Sección"
@@ -2711,6 +3237,16 @@ msgstr "Sección / Nota"
 #: model_terms:ir.ui.view,arch_db:base_invoicing.account_selectable_item_view_tree
 msgid "Select"
 msgstr "Seleccionar"
+
+#. module: base_invoicing
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__customer_payment_mode_id
+msgid "Select the default payment mode for this customer."
+msgstr "Seleccionar el modo de pago predeterminado para este cliente."
+
+#. module: base_invoicing
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__supplier_payment_mode_id
+msgid "Select the default payment mode for this supplier."
+msgstr "Seleccionar el modo de pago predeterminado para este proveedor."
 
 #. module: base_invoicing
 #. odoo-python
@@ -2753,6 +3289,7 @@ msgstr "Nº de elementos seleccionables"
 #. module: base_invoicing
 #. odoo-python
 #: code:addons/base_invoicing/models/account_selectable_item.py:0
+#: code:addons/base_invoicing/models/account_selectable_item_hybrid_view.py:0
 #: code:addons/base_invoicing/tests/test_account_selectable_item.py:0
 #: model:ir.model.fields,field_description:base_invoicing.field_account_selectable_item__selected
 msgid "Selected"
@@ -2786,6 +3323,8 @@ msgstr "Seleccionado: Sí"
 
 #. module: base_invoicing
 #: model:ir.model.fields,help:base_invoicing.field_res_fee__invoice_warn
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__picking_warn
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__purchase_warn
 msgid ""
 "Selecting the \"Warning\" option will notify user with the message, "
 "Selecting \"Blocking Message\" will throw an exception with the message and "
@@ -2849,6 +3388,11 @@ msgid "Share partner of partner"
 msgstr "Socio compartido"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__es_hoja
+msgid "Sheet"
+msgstr ""
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__show_credit_limit
 msgid "Show Credit Limit"
 msgstr "Mostrar límite de crédito"
@@ -2862,11 +3406,6 @@ msgstr "Cargar y mostrar los registros del lote asociados a este producto"
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__signup_type
 msgid "Signup Token Type"
 msgstr "Tipo de token de registro"
-
-#. module: base_invoicing
-#: model:ir.model.fields,field_description:base_invoicing.field_account_invoiceset__some_posted_invoice
-msgid "Some posted invoice"
-msgstr "Alguna factura publicada (s/n)"
 
 #. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__specific_property_product_pricelist
@@ -2912,9 +3451,39 @@ msgstr ""
 "Planificado: Actividades futuras."
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__picking_warn
+msgid "Stock Picking"
+msgstr ""
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__street
 msgid "Street"
 msgstr "Calle"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__street_name
+msgid "Street Name"
+msgstr "Nombre de la calle"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__street_num
+msgid "Street number"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__street_type_id
+msgid "Street type"
+msgstr "Tipo de calle"
+
+#. module: base_invoicing
+#: model:ir.model,name:base_invoicing.model_res_config_settings
+msgid "Street type settings"
+msgstr "Ajustes de Configuración"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__street_type_shown
+msgid "Street type shown"
+msgstr "Tipo de calle mostrado"
 
 #. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__street2
@@ -2926,6 +3495,16 @@ msgstr "Calle 2"
 msgid "Summary of products with selected quantities for kanban display."
 msgstr ""
 "Resumen de productos con cantidades seleccionadas para la vista kanban."
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__property_purchase_currency_id
+msgid "Supplier Currency"
+msgstr "Moneda del proveedor"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__supplier_payment_mode_id
+msgid "Supplier Payment Mode"
+msgstr "Modo de pago del proveedor"
 
 #. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__supplier_rank
@@ -3040,6 +3619,18 @@ msgid "Templates and filters"
 msgstr "Plantillas y filtros"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__unit_use_ids
+msgid "Territorial Units"
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__credit_policy_id
+msgid ""
+"The Credit Control Policy used for this partner. This setting can be forced "
+"on the invoice. If nothing is defined, it will use the company setting."
+msgstr ""
+
+#. module: base_invoicing
 #: model:ir.model.fields,help:base_invoicing.field_res_fee__country_code
 msgid ""
 "The ISO country code in two chars. \n"
@@ -3111,6 +3702,18 @@ msgid "The same product cannot appear more than once in an invoice set."
 msgstr "El mismo producto no puede aparecer más de una vez en un lote."
 
 #. module: base_invoicing
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__property_stock_customer
+msgid ""
+"The stock location used as destination when sending goods to this contact."
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__property_stock_supplier
+msgid ""
+"The stock location used as source when receiving goods from this contact."
+msgstr ""
+
+#. module: base_invoicing
 #. odoo-python
 #: code:addons/base_invoicing/models/product_category.py:0
 msgid "The variable or attribute '%s' is not defined."
@@ -3137,6 +3740,15 @@ msgid ""
 msgstr "Cuenta a cobrar para este partner en lugar de la por defecto."
 
 #. module: base_invoicing
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__property_purchase_currency_id
+msgid ""
+"This currency will be used, instead of the default one, for purchases from "
+"the current partner"
+msgstr ""
+"Esta moneda se utilizará, en lugar de la predeterminada, para las compras "
+"del proveedor actual"
+
+#. module: base_invoicing
 #: model:ir.model.fields,help:base_invoicing.field_res_fee__email_normalized
 msgid ""
 "This field is used to search on email address as the primary email field can"
@@ -3144,6 +3756,16 @@ msgid ""
 msgstr ""
 "Campo para buscar por email; el campo principal puede contener más que un "
 "email."
+
+#. module: base_invoicing
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__payment_next_action
+msgid "This is the next action to be taken."
+msgstr ""
+
+#. module: base_invoicing
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__payment_next_action_date
+msgid "This is when the manual follow-up is needed."
+msgstr ""
 
 #. module: base_invoicing
 #. odoo-python
@@ -3254,9 +3876,23 @@ msgid "Type of the exception activity on record."
 msgstr "Tipo de actividad con excepción."
 
 #. module: base_invoicing
+#: model:ir.model.fields,help:base_invoicing.field_res_fee__peppol_endpoint
+msgid ""
+"Unique identifier used by the BIS Billing 3.0 and its derivatives, also "
+"known as 'Endpoint ID'."
+msgstr ""
+"Identificador único utilizado por BIS Billing 3.0 y sus derivados, también "
+"conocido como 'Endpoint ID'."
+
+#. module: base_invoicing
 #: model_terms:ir.ui.view,arch_db:base_invoicing.account_move_line_view_list
 msgid "Unit Price"
 msgstr "Precio"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__unit_use_count
+msgid "Units"
+msgstr ""
 
 #. module: base_invoicing
 #. odoo-python
@@ -3326,14 +3962,29 @@ msgid "Vendor"
 msgstr "Proveedor"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__property_stock_supplier
+msgid "Vendor Location"
+msgstr ""
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__property_supplier_payment_term_id
 msgid "Vendor Payment Terms"
 msgstr "Condiciones de pago del proveedor"
 
 #. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__vies_vat_to_check
+msgid "Vies Vat To Check"
+msgstr "IVA VIES a verificar"
+
+#. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_account_selectable_item_hybrid_view__view_table
 msgid "View table name"
 msgstr "Nombre de tabla de vista"
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__es_tomo
+msgid "Volume"
+msgstr ""
 
 #. module: base_invoicing
 #. odoo-python
@@ -3470,6 +4121,11 @@ msgid ""
 msgstr ""
 "Está a punto de retirar este producto del lote. Consecuentemente, todas sus "
 "líneas asociadas serán eliminadas."
+
+#. module: base_invoicing
+#: model:ir.model.fields,field_description:base_invoicing.field_res_fee__zip_id
+msgid "ZIP Location"
+msgstr "Código postal"
 
 #. module: base_invoicing
 #: model:ir.model.fields,field_description:base_invoicing.field_res_fee__zip

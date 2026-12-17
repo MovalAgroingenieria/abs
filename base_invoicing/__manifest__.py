@@ -4,7 +4,7 @@
 {
     "name": "Massive Invoicing",
     "summary": "Massive invoicing based on invoice sets",
-    "version": "18.0.2.0.1",
+    "version": "18.0.3.0.1",
     "category": "Accounting/Accounting",
     "website": "https://www.moval.es",
     "author": "Moval Agroingeniería",

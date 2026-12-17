@@ -8,6 +8,7 @@
 import logging
 import re
 
+from lxml import etree
 from odoo import api, fields, models
 from odoo.exceptions import UserError, ValidationError
 from odoo.tools import sql as odoo_sql
@@ -384,13 +385,13 @@ if selectable_ids:
             ("x_selectable_item_id", "Selectable Item ID", "integer", ""),
             (
                 "x_productlink_id",
-                "Product link",
+                self.env._("Product link"),
                 "many2one",
                 "account.invoiceset.productlink",
             ),
-            ("x_selected", "Selected", "boolean", ""),
-            ("x_quantity", "Quantity", "float", ""),
-            ("x_partner_id", "Customer", "many2one", "res.partner"),
+            ("x_selected", self.env._("Selected"), "boolean", ""),
+            ("x_quantity", self.env._("Quantity"), "float", ""),
+            ("x_partner_id", self.env._("Customer"), "many2one", "res.partner"),
         ]
         custom_labels = {
             line.field_id.id: line.custom_label
@@ -466,3 +467,54 @@ if selectable_ids:
                     error=str(e),
                 )
             ) from e
+
+    def _sync_base_specs_translations(self):
+        """Update translations for all generated hybrid fields in the current language."""
+        ir_fields = self.env["ir.model.fields"].sudo()
+        view_env = self.env["ir.ui.view"].sudo()
+
+        for hybrid in self:
+            if not hybrid.model_id or not hybrid.category_id:
+                continue
+            model_name = hybrid.billable_model_id.model
+            billable_model = hybrid.env[model_name]
+            billable_cols = hybrid._get_billable_columns(
+                hybrid.category_id,
+                model_name,
+                billable_model._table,
+                "bt",
+            )
+            field_specs = hybrid._get_field_specs(
+                hybrid.category_id, model_name, billable_cols
+            )
+            labels_by_name = {
+                fname: desc for fname, desc, _ttype, _relation in field_specs
+            }
+
+            # 1. Actualizar ir.model.fields del modelo híbrido
+            fields_to_update = ir_fields.search(
+                [
+                    ("model_id", "=", hybrid.model_id.id),
+                    ("name", "in", list(labels_by_name.keys())),
+                ]
+            )
+            for field_rec in fields_to_update:
+                new_label = labels_by_name.get(field_rec.name)
+                if new_label and field_rec.field_description != new_label:
+                    field_rec.write({"field_description": new_label})
+
+            # 2. Actualizar atributo string de esos campos en la vista de lista
+            if hybrid.tree_view_id and hybrid.tree_view_id.arch_db:
+                root = etree.fromstring(hybrid.tree_view_id.arch_db.encode())
+                changed = False
+                for field_el in root.iter("field"):
+                    fname = field_el.get("name")
+                    if fname in labels_by_name:
+                        esc_label = labels_by_name[fname].replace('"', "&quot;")
+                        if field_el.get("string") != esc_label:
+                            field_el.set("string", esc_label)
+                            changed = True
+                if changed:
+                    view_env.browse(hybrid.tree_view_id.id).write(
+                        {"arch": etree.tostring(root, encoding="unicode")}
+                    )
